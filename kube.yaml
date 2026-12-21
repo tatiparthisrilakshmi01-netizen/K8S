@@ -1,0 +1,12 @@
+apiversion: eksctl.io/v1alpha5
+kind: clusterconfig
+
+metadata:
+  name: roboshop
+  region: ap-southeat-2
+
+managednodegroups:
+  -name: managed-ng
+    instanceType: t3.medium
+    desiredcapacity: 2
+    
