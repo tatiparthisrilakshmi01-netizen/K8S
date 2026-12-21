@@ -5,7 +5,7 @@ metadata:
   name: roboshop
   region: ap-southeat-2
 
-managednodegroups:
+managedNodeGroups:
   -name: managed-ng
   instanceType: t3.medium
   desiredcapacity: 2
