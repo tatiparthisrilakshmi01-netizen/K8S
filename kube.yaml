@@ -7,6 +7,6 @@ metadata:
 
 managednodegroups:
   -name: managed-ng
-    instanceType: t3.medium
-    desiredcapacity: 2
+  instanceType: t3.medium
+  desiredcapacity: 2
     
